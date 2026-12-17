@@ -1,0 +1,28 @@
+#connection{margin:-8px auto 12px;font-size:12px}
+.room{position:relative;background:url(/classroom.svg) center/cover;aspect-ratio:3;border-radius:20px;container-type:inline-size;overflow:hidden}
+.room div{position:absolute;top:17%;left:18%;width:50%;color:#fff9df}
+.room strong{display:block;font:5cqw/1.9 Jua,sans-serif}
+.room small{font-size:3cqw}
+.room img{position:absolute;right:6%;bottom:6%;height:91%;filter:drop-shadow(0 3px 2px #63381933);animation:read 4s infinite}
+.activities{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:15px 0}
+.activities button{display:flex;align-items:center;gap:10px;text-align:left;padding:12px;font:19px/1.25 Jua,sans-serif;letter-spacing:-.4px}
+.activities img{width:40px;background:var(--tint);padding:6px;border-radius:14px}
+.activities button:hover,.activities button:last-child{background:var(--tint)}
+.activities button:last-child{grid-column:1/-1;justify-content:center}
+.activities small{font-size:13px;margin-top:2px}
+.classroom textarea{min-height:78px}
+.classroom form textarea{min-height:50px}
+.classroom #lesson>p{margin:14px 0 6px}
+.scene-menu{display:flex;flex-wrap:wrap;justify-content:center;margin:20px 0;gap:12px}
+.dialogue{max-height:32dvh;overflow:auto;text-align:left;margin:16px 0}
+.dialogue p{background:var(--tint);border-radius:16px;padding:12px;margin:6px 0}
+.dialogue .user{background:var(--paper);border:1px solid var(--edge)}
+.dialogue summary{padding:6px;font-size:14px}
+.classroom .primary{margin-bottom:10px}
+@media(max-width:570px){
+ .activities{gap:9px}
+ .activities button{flex-direction:column;text-align:center;gap:4px;font-size:16px;padding:9px 3px}
+ .activities button:last-child{flex-direction:row}
+ .activities img{width:32px;padding:4px}
+ .activities small{font-size:11px}
+}

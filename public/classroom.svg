@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200">
+<defs>
+ <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#ffedc1"/><stop offset="1" stop-color="#fbd09f"/></linearGradient>
+ <linearGradient id="green" x2="0" y2="1"><stop stop-color="#487c70"/><stop offset="1" stop-color="#619382"/></linearGradient>
+ <pattern id="books" width="46" height="44" patternUnits="userSpaceOnUse"><rect width="46" height="44" fill="#a66549"/><path fill="#ffb6a1" d="M1 10h10v28H1z"/><path fill="#9dd8d5" d="M13 6h10v32H13z"/><path fill="#ffe195" d="M26 11l9-2 8 27-10 2z"/><path stroke="#fff3c2" stroke-width="3" d="M2 17h8m4 12h8m7-11 8-2"/><path stroke="#f4bd87" stroke-width="6" d="M0 41h46"/></pattern>
+</defs>
+<path fill="url(#wall)" d="M0 0h600v200H0z"/>
+<rect x="440" y="0" width="154" height="154" fill="#bce6ef"/>
+<path fill="#fff" d="M446 54q0-16 18-14 9-21 30-10 16 0 19 24Z"/>
+<path fill="#b6cd86" d="M440 110q34-88 90-22 30-45 70-23v92H440Z"/>
+<path stroke="#fff3d6" stroke-width="8" d="M518 0v130M447 62h153"/>
+<g stroke="#b8754c" stroke-width="4">
+ <rect x="-8" y="34" width="92" height="150" rx="6" fill="url(#books)"/>
+ <rect x="98" y="16" width="343" height="136" rx="10" fill="#efb67a"/>
+ <rect x="108" y="26" width="323" height="116" rx="5" fill="url(#green)"/>
+ <path fill="#f8c184" d="M0 156h600v44H0z"/><path fill="#d98d5d" d="M0 178h600v22H0z"/>
+ <path fill="#f69b90" d="M556-4q0 44 25 71-25 32-23 70h46V-4Z"/>
+ <path stroke="#ffebbb" stroke-width="8" d="M574 68h26"/>
+</g>
+<path fill="#fff4d3" d="M147 39l4 10 9 4-9 3-4 10-3-10-10-3 10-4zm219 52 4 9 8 3-8 3-4 9-3-9-8-3 8-3z"/>
+<path stroke="#ffe695" stroke-linecap="round" stroke-width="3" fill="none" d="M193 86q65-8 141-1"/>
+<path stroke="#fff" stroke-width="5" d="M142 138h33"/>
+<g stroke="#995939" stroke-width="3" stroke-linejoin="round">
+ <path fill="#f39c93" d="M46 166h106v16H46Z"/><path fill="#9dd3c1" d="M60 150h105v16H60Z"/>
+ <path stroke="#fff2c9" stroke-width="8" d="M54 174h96m-81-16h94"/>
+ <path fill="#fff5ce" d="M212 161q30-18 74-1 35-15 80-3l-16 24q-27-7-65 1-32-10-82-1Z"/>
+ <path d="M286 160l-1 22"/>
+</g></svg>
